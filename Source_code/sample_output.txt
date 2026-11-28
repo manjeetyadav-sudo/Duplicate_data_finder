@@ -1,0 +1,8 @@
+=== Duplicate Data Finder — Execution Summary ===
+Total records processed : 6
+Unique records saved  : 4
+Duplicate records found : 2
+
+Duplicate entries detected:
+  - ankit@example.com
+  - rahul@example.com
